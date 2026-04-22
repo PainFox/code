@@ -1,6 +1,6 @@
 #include <stdio.h>
 
 int main() {
-    printf("helloworld");
+    printf("你好世界\n");
     return 0;
 }
